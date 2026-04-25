@@ -7,9 +7,14 @@ This repository provides a step-by-step guide to creating and adding a new kerne
 ## 1. Create a Virtual Environment
 
 ```bash
-python -m venv myenv
+python -m venv venv
 ```
+OR
 
+```bash
+where python
+"... Local\Programs\Python\Python312\python.exe" -m venv venv
+```
 Activate it:
 
 * Windows:
