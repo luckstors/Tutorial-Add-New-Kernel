@@ -42,7 +42,7 @@ pip install ipykernel
 ## 3. Add the Kernel to Jupyter
 
 ```bash
-python -m ipykernel install --user --name=venv --display-name "Python (venv)"
+python -m ipykernel install --user --name nama_kernel
 ```
 
 ---
