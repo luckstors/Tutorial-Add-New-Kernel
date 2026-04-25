@@ -20,13 +20,13 @@ Activate it:
 * Windows:
 
 ```bash
-myenv\Scripts\activate
+venv\Scripts\activate
 ```
 
 * macOS/Linux:
 
 ```bash
-source myenv/bin/activate
+source venv/bin/activate
 ```
 
 ---
@@ -42,7 +42,7 @@ pip install ipykernel
 ## 3. Add the Kernel to Jupyter
 
 ```bash
-python -m ipykernel install --user --name=myenv --display-name "Python (myenv)"
+python -m ipykernel install --user --name=venv --display-name "Python (venv)"
 ```
 
 ---
@@ -58,7 +58,7 @@ jupyter lab
 ## 5. Select the Kernel
 
 * Open a new notebook
-* Choose: **Python (myenv)**
+* Choose: **Python (venv)**
 
 ---
 
@@ -73,7 +73,7 @@ jupyter kernelspec list
 ## Remove a Kernel
 
 ```bash
-jupyter kernelspec uninstall myenv
+jupyter kernelspec uninstall venv
 ```
 
 ---
